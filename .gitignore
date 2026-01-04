@@ -1,0 +1,47 @@
+
+# Maven / Build
+target/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Logs
+*.log
+
+# IDEs
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.springBeans
+.apt_generated
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Lombok / Generated classes
+*.class
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Maven Wrapper (optional)
+.mvn/wrapper/maven-wrapper.jar
+
+# Documentation
+HELP.md
